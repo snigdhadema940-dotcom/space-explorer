@@ -1,0 +1,204 @@
+body{
+    margin:0;
+    padding: 0%;
+    background-image: url("../images/homepage.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height:100vh;
+    width:100%;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.scientist {
+    cursor: pointer;
+}
+.user-banner {
+    text-align: center;
+    margin: 20px auto;
+    font-size: 22px;
+    color: #5f2c82; /* soft purple */
+    font-weight: 600;
+
+    background: #f3e8ff; /* very light lavender */
+    padding: 10px 20px;
+    border-radius: 20px;
+    width: fit-content;
+
+    border: 2px solid #e9d5ff; 
+}
+
+.user-banner span {
+    color: #ffffff;
+    background: #1e293b;
+    padding: 5px 12px;
+    border-radius: 20px;
+    margin-left: 5px;
+}
+
+#nav-bar{
+    background-color: rgba(11,15,26,0.6);
+    color:white;
+    font-size: 30px;
+    position: sticky;
+    display:flex;
+    text-align: center;
+    justify-content: space-between;
+    top:0;
+    cursor:pointer;   
+}
+#heading{
+    text-align: center;
+    color:#ffff;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 50px;
+    font-weight: bold;   
+}
+#nav-bar ul{
+    display:flex;
+    list-style-type:none;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+}
+#nav-bar li{
+    float: right;
+    font-size: 30px;
+    overflow: hidden;
+    padding: 0px 10px;
+    display:flex;
+}
+#nav-bar li:hover{
+    color:#ffff;
+    background-color: black;
+}
+#nav-bar button{
+    padding: 20px;
+    color:aliceblue;
+    background-color: rgb(75, 75, 139);
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 40px;
+    margin-left: auto;
+}
+#nav-bar button:hover{
+    background-color: rgb(34, 34, 72);
+}
+#nav-bar ul li a {
+    display: block;              
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffb3d9;              
+    transition: all 0.3s ease;
+}
+#blog-upperPart p{
+    font-size: 25px;
+    padding:none;
+    margin-top: 10px;
+    margin-bottom: 10px; 
+    color:#714f64;  
+}
+#blog-upperPart h1{
+    margin:20px;
+    color:#2d071f;
+}
+#blogs,#news,#scientist,#mysteries,#missions{
+    color:beige;
+    text-align: center;
+    border:beige;
+    box-shadow: 0 0 15px rgba(240, 217, 230, 0.7);
+    padding:70px;
+    margin:40px;
+    border-radius: 30px;
+    padding-top: 50px;
+    padding-left: 50px;
+    
+}
+#explore-blogs,#join{
+    padding: 10px 80px;
+    border:none;
+    border-radius:20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #7B5CFF;
+    color:beige;
+    cursor:pointer;    
+}
+#explore-blogs:hover,#join:hover{
+    background-color: #382a7a;   
+}
+#a,#mystery-text{
+    font-size: 30px;
+    font-weight: bold;
+    color:#FF6EC7;
+}
+.information,.information-mystery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;  
+    margin-top: 30px;
+}
+
+.card ,.card1{
+    background: rgba(11, 15, 26, 0.6);
+    border-radius: 20px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    color: beige;
+    box-shadow: 0 0 15px rgba(123, 92, 255, 0.7);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+
+
+.card img ,.card1 img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.card h3 ,.card1 h3,.card1 h2{
+    margin: 10px 0 5px 0;
+    color: #ff6ec7;
+}
+
+.card p ,.card1 p{
+    font-size: 14px;
+    color: #ddd;
+}
+
+
+.news-item h3 {
+    color: #64FFDA;
+
+    font-family: 'Orbitron', sans-serif;
+}
+
+.news-item a {
+    color: #8be9fd;
+    text-decoration: none;
+}
+
+.news-item a:hover {
+    text-decoration: underline;
+}
+.news-item img{
+    width:700px;
+    height:500px;
+    border-radius: 20px;
+}
+.news-item p{
+    font-size:20px;
+}

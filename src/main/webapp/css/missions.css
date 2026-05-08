@@ -1,0 +1,94 @@
+body{
+    margin:0;
+    background-image: url(../images/missionsbg.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    text-align: center;
+}
+#nav-bar{
+    background-color: rgba(11,15,26,0.6);
+    color:white;
+    font-size: 30px;
+    position: sticky;
+    display:flex;
+    text-align: center;
+    justify-content: space-between;
+    top:0;
+    cursor:pointer;  
+    position:sticky; 
+}
+#nav-bar ul{
+    display:flex;
+    list-style-type:none;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+}
+#nav-bar li{
+    float: right;
+    font-size: 30px;
+    overflow: hidden;
+    padding: 0px 10px;
+    display:flex;
+}
+#nav-bar li:hover{
+    color:#ffff;
+    background-color: black;
+}
+#nav-bar button{
+    padding: 20px;
+    color:aliceblue;
+    background-color: rgb(75, 75, 139);
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 40px;
+    margin-left: auto;
+}
+#nav-bar button:hover{
+    background-color: rgb(34, 34, 72);
+}
+#nav-bar ul li a {
+    display: block;              
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffb3d9;              
+    transition: all 0.3s ease;
+}
+.card{
+    display:flex;
+    flex-direction: row;
+    border: whitesmoke;
+    margin:30px;
+    padding:10px;
+    border: 2px solid #551480; 
+  box-shadow:
+    0 8px 25px rgba(22, 5, 52, 0.3),  
+    0 4px 15px rgba(77, 19, 21, 0.2);
+    border-radius:30px;
+    color:rgb(59, 59, 59);
+    
+}
+.cardContent{
+    border:whitesmoke;
+}
+.card h2,.card p,.card h3{
+    text-align:left;
+}
+.card h1{
+    color:rgb(26, 26, 89)
+}
+.card p{
+    font-size:25px;
+}
+.desc{
+    text-align:center;
+    
+}
+.card img{
+    width:500px;
+    height:300px;
+}

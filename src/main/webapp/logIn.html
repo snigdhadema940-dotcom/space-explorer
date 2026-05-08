@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space-Explorer</title>
+    <style>
+    #logIn-page{
+        background-color: rgb(149, 207, 244);
+        width:500px;
+        height:400px;
+        border-radius: 20px;
+        text-align: center;
+        margin: auto;
+        margin-top: 100px;
+        
+    }
+    #login-button{
+        color:white;
+        background-color: #24243e;
+        padding: 15px;
+        border-radius: 20px;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    #message{
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+    #name,#email,#password{
+        size: 30px;
+        font-size: 30px;
+        
+        margin:10px;
+        border-radius: 5px;
+        
+    }
+    body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    align-items: center;
+}
+</style>
+</head>
+<body>
+    <form id="logIn-page" method="post" action="login.jsp">
+        <h1>Log In to your Account!!</h1>
+
+        <input type="text" placeholder="Enter your name" id="name" name="name"><br>
+
+        <input type="email" placeholder="Enter your email" id="email" name="email"><br>
+
+        <input type="password" placeholder="Enter your password" id="password" name="password"><br>
+
+        <button type="submit" id="login-button">Log In</button>
+
+        <p id="error" style="color:red;"></p>
+        <p>Dont have an Account!!<a href="signUp.html">SignUp here</a></p>
+    </form>
+    <script src="signIn.js"></script>   
+</body>
+</html>

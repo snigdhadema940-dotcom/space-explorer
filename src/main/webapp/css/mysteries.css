@@ -1,0 +1,76 @@
+body{
+    margin:0;
+    background-image: url(../images/mysteries-background.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+    text-align: center;
+}
+#nav-bar{
+    background-color: rgba(11,15,26,0.8);
+    color:white;
+    font-size: 30px;
+    position: sticky;
+    display:flex;
+    text-align: center;
+    justify-content: space-between;
+    top:0;
+    cursor:pointer;  
+    position:sticky; 
+}
+#nav-bar ul{
+    display:flex;
+    list-style-type:none;
+    flex-direction: row;
+    margin: 0;
+    padding: 0;
+}
+#nav-bar li{
+    float: right;
+    font-size: 30px;
+    overflow: hidden;
+    padding: 0px 10px;
+    display:flex;
+}
+#nav-bar li:hover{
+    color:#ffff;
+    background-color: black;
+}
+#nav-bar button{
+    padding: 20px;
+    color:aliceblue;
+    background-color: rgb(75, 75, 139);
+    border: none;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 40px;
+    margin-left: auto;
+}
+#nav-bar button:hover{
+    background-color: rgb(34, 34, 72);
+}
+#nav-bar ul li a {
+    display: block;              
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #ffb3d9;              
+    transition: all 0.3s ease;
+}
+.card{
+    border:2px solid beige;
+    border-radius:25px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+    margin:30px;
+    padding:20px;
+}
+.card p{
+    font-size:20px;
+    text-align:left;
+}
+.card img{
+    height:300px;
+    width:500px;
+    border-radius:30px;
+}

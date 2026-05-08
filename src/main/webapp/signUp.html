@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Space-Explorer</title>
+    <style>
+    #signup-page{
+        background-color: rgb(149, 207, 244);
+        width:500px;
+        height:400px;
+        border-radius: 20px;
+        text-align: center;
+        margin: auto;
+        margin-top: 100px;
+        
+    }
+    #signup-button{
+        color:white;
+        background-color: #24243e;
+        padding: 15px;
+        border-radius: 20px;
+        font-size: 20px;
+        margin-top: 20px;
+    }
+    #message{
+        margin-top: 20px;
+        padding-top: 20px;
+    }
+    #name,#email,#password{
+        size: 30px;
+        font-size: 30px;
+        
+        margin:10px;
+        border-radius: 5px;
+        
+    }
+    body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: black;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    align-items: center;
+}
+</style>
+</head>
+<body>
+    <form action="register.jsp" method="post" id="signup-page">
+    <h1>Create your Account!!</h1>
+
+    <input type="text" name="name" id="name" placeholder="enter your name" required><br>
+    <input type="email" name="email" id="email" placeholder="enter your email" required><br>
+    <input type="password" name="password" id="password" placeholder="enter the password" required><br>
+
+    <button type="submit" id="signup-button">Sign Up</button>
+
+    <p>Already have an account ? 
+        <a href="logIn.html">Sign in to your account</a>
+    </p>
+</form>
+    <script src="login.js"></script>   
+</body>
+</html>
